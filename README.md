@@ -1,11 +1,7 @@
 # Cybersecurity-Threat-Analyzer
 Automated threat detection and vulnerability remediation console built with responsive UI logic
 
-An advanced, responsive Security Operations Center (SOC) dashboard mockup engineered to simulate real-time network traffic log analysis, behavioral signature matching, and automated threat remediation workflows. This application processes incoming security logs, isolates critical infrastructure vulnerabilities, and provides defensive remediation strategies.
-
-Live Production Deployment: [👉 Launch Enterprise Live Dashboard](index.html)
-
----
+An advanced, responsive Security Operations Center (SOC) dashboard mockup engineered to simulate real-time network traffic log analysis, behavioral signature matching, and automated threat remediation workflows. This application processes incoming security logs, isolates critical infrastructure vulnerabilities, and provides defensive remediation strategy.
 
 ## 💻 System Architecture & UI Overview
 
